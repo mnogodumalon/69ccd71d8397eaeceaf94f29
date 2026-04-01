@@ -1,0 +1,5 @@
+- Mitarbeiter (mitarbeiter): vorname[string/text], nachname[string/text], rolle[lookup/select], abteilung[string/text], email[string/email], telefon[string/tel], notizen_mitarbeiter[string/textarea]
+- Aufgabenkategorien (aufgabenkategorien): kategorie_name[string/text], kategorie_beschreibung[string/textarea], prioritaet[lookup/radio], farbe[lookup/select]
+- Tagesplanung (tagesplanung): datum[date/date], mitarbeiter_ref[applookup/select], aufgabe_kategorie_ref[applookup/select], aufgabe_titel[string/text], aufgabe_beschreibung[string/textarea], status[lookup/select], prioritaet_aufgabe[lookup/radio], geplante_dauer[number], zeit_von[string/text], zeit_bis[string/text], notizen_aufgabe[string/textarea]
+  → mitarbeiter_ref links to app_id 69ccd700440885132932b86f
+  → aufgabe_kategorie_ref links to app_id 69ccd705674c82b1735d8827
